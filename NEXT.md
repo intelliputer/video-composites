@@ -1,16 +1,38 @@
-Yes—substantial baseline evidence is already in [intellivision/characterization](/home/cartheur/ame/aiventure/aiventure-github/intelliputer/video-composites/intellivision/characterization):
+# Next session: Intellivision composite-video analysis
 
-- Three Intellivision II pre-RF waveform captures, as CSV and JPEG.
-- Captured horizontal timing, sync, and 3.58 MHz colour burst.
-- A baseline taken at the raw-video line entering the RF modulator.
+**Resume:** Sunday 27 December 2026 at 10:00, Europe/Amsterdam.
 
-The existing [live-unit test plan](/home/cartheur/ame/aiventure/aiventure-github/intelliputer/video-composites/intellivision/gerbers/evidence/live-unit-analog-discovery-2-test.md) already correctly warns that the 2 kΩ figure is only an estimate and that the RF module input can affect the raw node.
+## Objective and current state
 
-What is missing is the decisive evidence:
+Continue the first composite-video installation on the **Intellivision 2609 (I)**. The 26 December entry in [ProjectNotes.txt](ProjectNotes.txt) says the RF modulator has been removed and the new assembled video-composite board is intended to replace it. The installation concept reuses the grounded RF housing and RCA jack, with the board insulated from the metal, and adds a separate 3.5 mm audio jack. The project note also calls for a 2573 connector inlet; confirm its exact type and installation requirements before making any mains-side changes.
 
-- Same-node capture with the RF can removed
-- Controlled `R9` / `R10` load-step captures
-- A baseline-versus-removal comparison into the board’s 75 Ω output
-- Measured DC bias at the UM1285 pin-1 video input
+The longer-term targets are a Sears Super Video Arcade and two Intellivision IIs. Treat each motherboard revision as a separate validation, not as proven interchangeable.
 
-So the characterization folder gives us the installed-RF baseline, but not yet the data needed to choose the minimum removal network.
+The [latest screen photo](intellivision/images/1798314990876.jpg) shows a legible Intellicart title screen and colour bars. Record the console, signal path, amplifier/board, display input, and when the photo was taken before using it as evidence of this particular installation. A photo alone cannot establish levels, termination, clipping, or the cause of colour fringing.
+
+## 1. Establish the exact first-article setup
+
+- Record motherboard revision, supply condition, cartridge/test scene, board revision, fitted components, and whether the composite board has already been assembled and connected. Photograph both board faces and wiring.
+- Identify raw video, regulated +5 V, audio and low-voltage ground against the actual motherboard and board; check continuity and component values, electrolytic polarity, transistor orientation, and for shorts with power off. Confirm the RCA centre and shield connections and isolation from the grounded housing.
+- Verify whether the fitted board actually has R9/R10 or provision for them. The [input-network proposal](intellivision/sans-rf-can/RF-INPUT-CHARACTERIZATION-PROPOSAL.md) is a proposal, not proof that the existing board includes those parts. Leave any experimental bias/load network unfitted initially.
+- Resolve the intended 2573 inlet and mains wiring separately; do not infer a wiring scheme from the name. Keep measurement equipment and hands clear of mains circuitry. Follow the [live-unit safety and connection plan](intellivision/gerbers/evidence/live-unit-analog-discovery-2-test.md).
+
+## 2. Capture the 2609 raw source after RF removal
+
+- With the board input disconnected if safely possible, use a high-impedance probe on the former modulator's raw-video input node and the console's low-voltage video ground. Do **not** put a 75 Ω load on the raw node. Record probe type, attenuation, loading, grounding, scene and WaveForms settings.
+- Measure regulated supply, blanking DC voltage, sync tip, blanking-to-sync amplitude, overall captured Vpp, horizontal period and sync width, and burst amplitude/frequency. Save CSVs and screenshots for dark, bright and colour-rich scenes; record actual sample rates and probe scaling.
+- The [Intellivision II captures](intellivision/characterization/README.md) were made with its RF modulator connected and no 75 Ω load. They show approximately 63.7 µs line spacing, 4.8 µs sync and 0.359 Vpp for the narrow-sync capture. Use them as a cross-model reference only, not a same-unit pre-removal baseline.
+- The 2609's RF can is already removed: do not claim a before/after result or a former UM1285 pin-1 DC measurement unless a genuine pre-removal record is found. If needed, obtain a separately identified baseline from a comparable unmodified 2609; differences between units remain a limitation.
+
+## 3. Test the assembled amplifier and output
+
+- With power off, connect the verified board input and supply; then capture raw input and board output under the same test scenes, preferably simultaneously. Use a confirmed **single 75 Ω termination** at `VID_OUT`; avoid double termination. Note cable, display/scaler, termination, supply and test conditions.
+- Record output sync tip and blanking, sync amplitude, total Vpp, burst, polarity, and evidence of clipping, ringing or unstable sync. Inspect dark, bright and colour-rich scenes for correct colour, edge smearing, ghosting and audio-correlated interference. A nominal composite signal is approximately 1 Vpp including sync; evaluate waveform and picture together rather than judging by Vpp alone.
+- If a raw-source change or output defect warrants it, use the staged high-value load tests and candidate R9/R10 experiments in the [RF-removal criteria](intellivision/sans-rf-can/RF-CAN-REMOVAL-TEST-CRITERIA.md). Power off before changes. Do not select or solder a guessed replacement resistor or apply a 75 Ω load to the raw node. Without a comparable pre-removal baseline, assess results as absolute and cross-unit observations, not proof of no degradation.
+- Repeat after 30 minutes, resets and scene changes. Save captures, photos and an observation table; log anomalies and stop short of declaring production readiness on one unit.
+
+## 4. Review and expand
+
+- Compare the recorded measurements with the schematic and the actual populated board. Reconcile the stale statement in [CIRCUIT-ANALYSIS.md](intellivision/doc/CIRCUIT-ANALYSIS.md) that the modern schematic is a placeholder with the current KiCad source and validation reports before changing design documentation.
+- Update the analysis or simulation from measured waveforms, clearly distinguishing estimates, observations and untested assumptions. Repeat on the Sears and Intellivision II units before generalising any input-network or component choice.
+- Record the session, filenames, measurements, decisions and next action in project notes. Preserve the existing [RF-removal test criteria](intellivision/sans-rf-can/RF-CAN-REMOVAL-TEST-CRITERIA.md) and [live-unit capture plan](intellivision/gerbers/evidence/live-unit-analog-discovery-2-test.md) as detailed references.
