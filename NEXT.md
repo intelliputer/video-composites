@@ -2,6 +2,17 @@
 
 **Resume:** Sunday 27 December 2026 at 10:00, Europe/Amsterdam.
 
+## Bench checklist
+
+- [ ] Record the 2609 motherboard and composite-board revisions, cartridge, wiring and display setup; photograph the board and connections.
+- [ ] **Power off:** verify video, audio, +5 V and low-voltage ground; check polarity, transistor orientation, shorts and insulation from the RF housing. Confirm the inlet separately before any mains work.
+- [ ] **Raw video:** with a high-impedance probe, capture dark, bright and colour scenes; record DC level, sync, burst and Vpp. Do not connect 75 Ω to the raw node.
+- [ ] **Board output:** connect the verified board with power off, then measure its output with one confirmed 75 Ω termination. Save input/output waveforms and check sync, colour and clipping.
+- [ ] Check the picture and sound, then repeat after 30 minutes and through resets and scene changes.
+- [ ] Save captures, photos and results; note problems and next steps. Test other console revisions separately.
+
+See the sections below for measurement details, limitations and the full safety references.
+
 ## Objective and current state
 
 Continue the first composite-video installation on the **Intellivision 2609 (I)**. The 26 December entry in [ProjectNotes.txt](ProjectNotes.txt) says the RF modulator has been removed and the new assembled video-composite board is intended to replace it. The installation concept reuses the grounded RF housing and RCA jack, with the board insulated from the metal, and adds a separate 3.5 mm audio jack. The project note also calls for a 2573 connector inlet; confirm its exact type and installation requirements before making any mains-side changes.
