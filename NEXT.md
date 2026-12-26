@@ -11,7 +11,7 @@
 - [ ] Check the picture and sound, then repeat after 30 minutes and through resets and scene changes.
 - [ ] Save captures, photos and results; note problems and next steps. Test other console revisions separately.
 
-See the sections below for measurement details, limitations and the full safety references.
+See the sections below for measurement details, limitations and the full safety references. The [agent session guide](intellivision/characterization/SESSION-AGENT-GUIDE.md) explains how we will work through and document each checkpoint together.
 
 ## Objective and current state
 
