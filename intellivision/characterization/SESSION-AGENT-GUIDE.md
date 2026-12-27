@@ -1,6 +1,6 @@
 # Agent guide: collaborative Intellivision video session
 
-Use this guide with the [bench checklist and analysis plan](../../NEXT.md). It is for the assistant working alongside the person at the bench: the person performs and confirms physical actions; the assistant helps plan, interpret evidence and maintain the record. The first target is the Intellivision 2609 (I), with its RF modulator already removed.
+Use this guide with the [preparation checklist and analysis plan](../../NEXT.md). It is for the assistant working alongside the person at the bench: the person performs and confirms physical actions; the assistant helps plan, interpret evidence and maintain the record. First prepare and document the Intellivision 2609 (I) and Sears Super Video Arcade separately as a stable baseline for Intelliputer. The 2609's RF modulator is already removed; the Sears unit's current state is unconfirmed.
 
 ## Working together
 
@@ -11,6 +11,10 @@ Use this guide with the [bench checklist and analysis plan](../../NEXT.md). It i
 5. After each meaningful checkpoint, give a short interpretation and the next action. Update checklist status only when its required work is complete; note partial or blocked work in the session record. Ask for clarification when probe connections, grounding, termination or circuit identity are uncertain.
 
 ## Checklist walkthrough
+
+### 0. Prepare the consoles
+
+Before video measurements, work through the preliminary preparation in `NEXT.md` for each unit. Ask about its present condition and use new reassembly photographs as they become available; existing photographs show disassembly. Document mounting, power arrangements, any inlet work, operational checks and remaining faults separately. Do not invent a pre-removal RF baseline for the 2609 or assume the Sears unit's RF or operating state. Keep mains work disconnected and have modifications inspected by a qualified technician before power-up.
 
 ### 1. Identify and document
 

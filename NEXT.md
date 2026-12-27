@@ -1,6 +1,19 @@
-# Next session: Intellivision composite-video analysis
+# Next session: prepare two consoles for composite-video work
 
-**Resume:** Sunday 27 December 2026 at 10:00, Europe/Amsterdam.
+First establish a stable, documented foundation for the Intellivision 2609 (I)
+and the Sears Super Video Arcade. These are separate units and each needs its own
+record before its composite modification is evaluated for the Intelliputer project.
+
+## Preliminary console preparation
+
+- [ ] Record each unit's exact model, motherboard revision, condition, existing modifications, power arrangement and known faults. Photograph parts and connections during reassembly; the existing case photos document disassembly, not necessarily the current state.
+- [ ] Establish a stable case foundation for each unit: inspect mounting posts and hardware, secure the transformer, power board and motherboard on appropriate supports, and check cable routing and clearance. Record missing or damaged parts and any work still needed.
+- [ ] For the 2609, identify the exact 2573 inlet and assess its fit, mounting, insulation and protection of mains connections before modifying the cord or case. Confirm the Sears power arrangement separately. Keep the units unplugged during mechanical and wiring work; have mains modifications inspected by a qualified technician before power-up.
+- [ ] Once each unit is safely assembled for testing, document its power supply and operational baseline, test equipment, cartridge, display and signal path; record actual results, unresolved faults and evidence. Where original RF remains available, record its picture and audio before removal. Do not remove an RF modulator merely to establish the baseline.
+- [ ] Record baseline limitations separately: the 2609's RF modulator has already been removed, so a same-unit pre-removal baseline cannot be recreated. The Sears unit's present RF and operating state are unconfirmed. Resolve faults or document them before interpreting composite results.
+
+Proceed to the video checklist for each unit after its preparation and baseline
+are documented. The two Intellivision IIs remain later, separate targets.
 
 ## Bench checklist
 
@@ -17,7 +30,8 @@ See the sections below for measurement details, limitations and the full safety 
 
 Continue the first composite-video installation on the **Intellivision 2609 (I)**. The 26 December entry in [ProjectNotes.txt](ProjectNotes.txt) says the RF modulator has been removed and the new assembled video-composite board is intended to replace it. The installation concept reuses the grounded RF housing and RCA jack, with the board insulated from the metal, and adds a separate 3.5 mm audio jack. The project note also calls for a 2573 connector inlet; confirm its exact type and installation requirements before making any mains-side changes.
 
-The longer-term targets are a Sears Super Video Arcade and two Intellivision IIs. Treat each motherboard revision as a separate validation, not as proven interchangeable.
+The Sears Super Video Arcade is the second immediate preparation target. Treat
+each motherboard revision as a separate validation, not as proven interchangeable.
 
 The [latest screen photo](intellivision/images/1798314990876.jpg) shows a legible Intellicart title screen and colour bars. Record the console, signal path, amplifier/board, display input, and when the photo was taken before using it as evidence of this particular installation. A photo alone cannot establish levels, termination, clipping, or the cause of colour fringing.
 
