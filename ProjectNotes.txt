@@ -13,4 +13,5 @@ The Ideal Intelli
     2100: I completely removed the RF modulator from a Intellivision 2609 (I) that I want to replace the box with the new assembled video composites board. Also will add a 2573 Connector Inlet. Will extend this modification to a Sears Super Video Arcade and two Intellivision IIs, so that all boxes can be run whenever desired.
 27.12.2026
     1723: Continuing with the 2609 and Sears mods.
+    2030: Sears system is ready with the 2609 board for testing.
     
