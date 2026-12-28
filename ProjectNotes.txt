@@ -16,4 +16,5 @@ The Ideal Intelli
     2030: Sears system is ready with the 2609 board for testing.
 28.12.2026
     1442: Will resume shortly with the soldered board and 3.5 mm mono jack.
+    1930: No visibility on the 12 volt supply that can be used in the old RF can box. OGhugo system fitting better than the original design. Will reassemble and move forward with the functioning intellivision in-hand, changing the AC cable and walking-through the computer aspects.
     
