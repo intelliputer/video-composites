@@ -14,4 +14,6 @@ The Ideal Intelli
 27.12.2026
     1723: Continuing with the 2609 and Sears mods.
     2030: Sears system is ready with the 2609 board for testing.
+28.12.2026
+    1442: Will resume shortly with the soldered board and 3.5 mm mono jack.
     
