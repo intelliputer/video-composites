@@ -1,5 +1,28 @@
 # Sears Super Video Arcade composite installation plan
 
+## Paused — 28 December 2026
+
+The operator plans to pause installation and reassemble the Sears while the
+design decisions are considered. Reassembly is planned, not yet reported as
+complete. The assembled composite board has not been reported as connected or
+tested in this console.
+
+The operator reports that the current board is slightly too large for the RF
+can frame. A likely direction is a smaller design that fits the frame and
+performs the same functions as the Oghugo board, subject to understanding and
+validating its circuit. Decisions remain open on the 12 V-to-5 V supply,
+replacement RF video bias/shunt, board dimensions and mounting. The Oghugo
+board's exact circuit has not been established; the available photos do not
+show enough copper traces to reconstruct it reliably.
+
+Oghugo reference photos: [populated board](../../images/oghugo.webp),
+[unpopulated board](../../images/oghugo-free.webp), and
+[example installation](../../images/oghugo-soldered.webp). Obtain a clear
+solder-side photo and component markings, or other reliable circuit evidence,
+before deciding how to reproduce its functions. Measure the actual available
+space in the RF frame before a new layout. No redesign or installation is
+approved by this note alone.
+
 ## Scope and status
 
 Install the assembled Intellivision composite board in the space vacated by
@@ -69,3 +92,27 @@ permanent pull-up or shunt based on that range alone. Evaluate the waveform
 and a suitable board-specific bias circuit before finalizing the installation.
 The supply card with the previously reported hot C502 remains set aside for
 separate diagnosis.
+
+## Candidate 12 V-to-5 V regulator
+
+The [AS78Lxx datasheet](../../datasheets/AS78Lxx.pdf) specifies the AS78L05
+as a 5 V regulator with up to 100 mA output. For its TO-92 Z package, pin 1
+is output, pin 2 is ground and pin 3 is input; check the manufacturer's
+package diagram and actual footprint orientation. Its typical application
+shows 0.33 µF from input to ground and 0.1 µF from output to ground. The
+[Diotec DI78LxxZAB datasheet](../../datasheets/di78l00zab.pdf) is a separate
+manufacturer's reference; confirm the exact part before using its details.
+
+The existing board's [nominal simulation](../../gerbers/evidence/README.md)
+estimates Q1 and Q2 collector currents of 3.29 mA and 38.24 mA, respectively.
+Together with bias currents, this suggests a supply current above 41.5 mA,
+below the regulator's 100 mA rating. This is not a measured total, a
+worst-case limit, or an estimate for a redesigned board. Measure the assembled
+board from a current-limited 5 V supply and reassess after any circuit changes.
+
+At 12 V input, 5 V output and approximately 42 mA load, regulator dissipation
+is approximately 0.29 W, plus its own operating current. Check junction and
+enclosure temperatures and component tolerances in the intended mounting;
+the 100 mA current rating alone does not establish thermal suitability.
+The regulator powers the amplifier and does not by itself establish the
+required motherboard-side video bias or shunt.
